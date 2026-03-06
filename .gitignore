@@ -1,0 +1,8 @@
+# Data files
+data/**
+data/processed/*.csv
+data/raw/*.csv
+notebooks/data
+
+#Environment files
+sparkleEnv/
